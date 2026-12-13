@@ -1,0 +1,140 @@
+:root {
+  --council-green: #123d27;
+  --council-green-light: #e9f1ec;
+  --text: #1f2923;
+  --muted: #5e6b63;
+  --border: #d6ded9;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: #f4f6f5;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1.1rem;
+  color: #fff;
+  background: var(--council-green);
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
+}
+
+.eyebrow, .subtitle {
+  margin: 0;
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin-top: 0.2rem;
+  opacity: 0.9;
+}
+
+.header-button {
+  padding: 0.65rem 0.8rem;
+  border: 1px solid rgba(255,255,255,0.7);
+  border-radius: 0.35rem;
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+}
+
+.header-button:hover,
+.header-button:focus-visible {
+  color: var(--council-green);
+  background: #fff;
+}
+
+main {
+  position: relative;
+  min-height: 0;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+}
+
+.about-panel {
+  position: absolute;
+  z-index: 1000;
+  top: 1rem;
+  left: 1rem;
+  width: min(25rem, calc(100% - 2rem));
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.45rem;
+  background: rgba(255,255,255,0.97);
+  box-shadow: 0 0.2rem 1rem rgba(0,0,0,0.16);
+}
+
+.about-panel h2 {
+  margin-top: 0;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  padding: 0.55rem 1rem;
+  color: var(--muted);
+  background: #fff;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+}
+
+.notice {
+  padding: 1rem;
+}
+
+.leaflet-control-layers {
+  max-width: min(20rem, 75vw);
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    align-items: flex-start;
+  }
+
+  .subtitle {
+    display: none;
+  }
+
+  #map {
+    min-height: 430px;
+  }
+
+  footer {
+    display: block;
+  }
+
+  footer span {
+    display: block;
+    margin: 0.15rem 0;
+  }
+}

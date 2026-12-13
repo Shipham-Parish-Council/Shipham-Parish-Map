@@ -1,87 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shipham Parish Council Map</title>
-
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f4f4f4;
-      color: #222;
-    }
-
-    header {
-      background: #123d27;
-      color: white;
-      padding: 32px 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 2.2rem;
-    }
-
-    header p {
-      margin: 8px 0 0;
-      font-size: 1.1rem;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-
-    .panel {
-      background: white;
-      border-radius: 8px;
-      padding: 30px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-    }
-
-    footer {
-      text-align: center;
-      color: #666;
-      padding: 30px 20px;
-      font-size: 0.9rem;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive map for Shipham, Rowberrow and Star">
+  <title>Shipham Parish Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIINfQ3ynj6O8/2G4pZQ+NfQm7D5lL8cW7E=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
-  <header>
-    <h1>Shipham Parish Council</h1>
-    <p>Interactive Parish Map</p>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">Shipham Parish Council</p>
+      <h1>Interactive Parish Map</h1>
+      <p class="subtitle">Shipham, Rowberrow and Star</p>
+    </div>
+    <button id="about-button" class="header-button" type="button" aria-expanded="false"
+      aria-controls="about-panel">About this map</button>
   </header>
 
   <main>
-    <div class="panel">
-      <h2>Shipham Parish Mapping</h2>
+    <section id="about-panel" class="about-panel" hidden>
+      <h2>About this map</h2>
+      <p>This demonstration map is being developed to bring together public information
+        about the parish and Parish Council assets. Use the layer control in the top-right
+        of the map to switch information on or off.</p>
+      <p>The map is indicative only. Check the originating authority before relying on
+        information for legal, planning or property decisions.</p>
+    </section>
 
-      <p>
-        This site is being developed by Shipham Parish Council to provide
-        public access to interactive mapping and spatial information about
-        Shipham, Rowberrow and the surrounding parish.
-      </p>
+    <div id="map" role="application" aria-label="Interactive map of Shipham Parish"></div>
 
-      <p>
-        The interactive map will include a range of local information,
-        environmental data, community assets and other relevant spatial
-        datasets.
-      </p>
-
-      <p><strong>Map currently under development.</strong></p>
-    </div>
+    <noscript>
+      <p class="notice">JavaScript must be enabled to use the interactive map.</p>
+    </noscript>
   </main>
 
   <footer>
-    Shipham Parish Council
+    <span>Shipham Parish Council</span>
+    <span>Base mapping © OpenStreetMap contributors</span>
+    <span id="data-status" aria-live="polite">Loading map data…</span>
   </footer>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
 </body>
 </html>
