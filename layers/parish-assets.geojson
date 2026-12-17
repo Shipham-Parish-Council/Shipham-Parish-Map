@@ -1,11 +1,398 @@
 {
   "type": "FeatureCollection",
-  "name": "parish-assets",
-  "crs": {
-    "type": "name",
-    "properties": {
-      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  "name": "Shipham Parish Council indicative land boundaries",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "SPC-A",
+        "name": "Parcel A – The Square eastern strip",
+        "location": "The Square / Garage",
+        "owner": "Shipham Parish Council",
+        "category": "Parish Council land",
+        "type": "Council-owned land",
+        "description": "Indicative Parish Council land boundary digitised from source plan page 2.",
+        "status": "Indicative boundary",
+        "source": "Parish land boundaries_0440 (1).pdf",
+        "source_page": 2,
+        "digitised": "2026-12-13",
+        "area_m2": 855.5,
+        "accuracy": "Digitised from a non-georeferenced red-line plan; verify against source and title evidence before legal or transactional use."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.798690236551728,
+              51.313806373571055
+            ],
+            [
+              -2.798688621585072,
+              51.3139787059587
+            ],
+            [
+              -2.798772473559293,
+              51.31397083836822
+            ],
+            [
+              -2.7988562799871644,
+              51.31396540791423
+            ],
+            [
+              -2.7989175982216743,
+              51.313957789157385
+            ],
+            [
+              -2.79898250346599,
+              51.31393004649032
+            ],
+            [
+              -2.7990428273637544,
+              51.31388916311424
+            ],
+            [
+              -2.7992224007767366,
+              51.313755425721595
+            ],
+            [
+              -2.7994511429000863,
+              51.31357467226214
+            ],
+            [
+              -2.799669087558945,
+              51.31336864375754
+            ],
+            [
+              -2.7996291902504145,
+              51.31335021171075
+            ],
+            [
+              -2.7996035081338766,
+              51.31334598959119
+            ],
+            [
+              -2.7993551303560937,
+              51.313543733760895
+            ],
+            [
+              -2.799088205422198,
+              51.31378669476513
+            ],
+            [
+              -2.7988561474868052,
+              51.31380011233367
+            ],
+            [
+              -2.798691898396053,
+              51.31380335697601
+            ],
+            [
+              -2.798690236551728,
+              51.313806373571055
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "SPC-B",
+        "name": "Parcel B – The Square western green",
+        "location": "The Square",
+        "owner": "Shipham Parish Council",
+        "category": "Parish Council land",
+        "type": "Council-owned land",
+        "description": "Indicative Parish Council land boundary digitised from source plan page 3.",
+        "status": "Indicative boundary",
+        "source": "Parish land boundaries_0440 (1).pdf",
+        "source_page": 3,
+        "digitised": "2026-12-13",
+        "area_m2": 1897.4,
+        "accuracy": "Digitised from a non-georeferenced red-line plan; verify against source and title evidence before legal or transactional use."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.7990036330205172,
+              51.3141265765183
+            ],
+            [
+              -2.79912424524195,
+              51.31398496788425
+            ],
+            [
+              -2.7993595523731964,
+              51.31406190106084
+            ],
+            [
+              -2.799491706916843,
+              51.31397172835108
+            ],
+            [
+              -2.799482516492076,
+              51.31394601385153
+            ],
+            [
+              -2.799544114055424,
+              51.31393452054613
+            ],
+            [
+              -2.799532652924215,
+              51.31391452101949
+            ],
+            [
+              -2.7996193326971364,
+              51.313894427718246
+            ],
+            [
+              -2.79968318987968,
+              51.3138729265619
+            ],
+            [
+              -2.7997379415242043,
+              51.31385857826062
+            ],
+            [
+              -2.7998109448379807,
+              51.31384564244519
+            ],
+            [
+              -2.7997877088433283,
+              51.31368416832156
+            ],
+            [
+              -2.799839859742649,
+              51.31355120360454
+            ],
+            [
+              -2.799880697169797,
+              51.31345541067467
+            ],
+            [
+              -2.799962580259639,
+              51.31334099602196
+            ],
+            [
+              -2.7998324032568256,
+              51.313315398425985
+            ],
+            [
+              -2.799725445346631,
+              51.313441274995625
+            ],
+            [
+              -2.7994087881851346,
+              51.313681695627146
+            ],
+            [
+              -2.7992766668599303,
+              51.31378473020696
+            ],
+            [
+              -2.7991787421973418,
+              51.31387200633309
+            ],
+            [
+              -2.7989625187586054,
+              51.31411518161683
+            ],
+            [
+              -2.7989945053368808,
+              51.314125154797615
+            ],
+            [
+              -2.7990036330205172,
+              51.3141265765183
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "SPC-C",
+        "name": "Parcel C – War Memorial green",
+        "location": "Fair Hill / Hollow Road",
+        "owner": "Shipham Parish Council",
+        "category": "Parish Council land",
+        "type": "Council-owned land",
+        "description": "Indicative Parish Council land boundary digitised from source plan page 4.",
+        "status": "Indicative boundary",
+        "source": "Parish land boundaries_0440 (1).pdf",
+        "source_page": 4,
+        "digitised": "2026-12-13",
+        "area_m2": 792.7,
+        "accuracy": "Digitised from a non-georeferenced red-line plan; verify against source and title evidence before legal or transactional use."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.797893925701886,
+              51.31432169490225
+            ],
+            [
+              -2.797630517897817,
+              51.31434036650748
+            ],
+            [
+              -2.797820549705984,
+              51.31430415821512
+            ],
+            [
+              -2.7980459698453592,
+              51.31429019711292
+            ],
+            [
+              -2.798203036282906,
+              51.31426979945834
+            ],
+            [
+              -2.7983804495945184,
+              51.3142224806837
+            ],
+            [
+              -2.798499628659503,
+              51.31417507639558
+            ],
+            [
+              -2.7986238354906363,
+              51.314137197236825
+            ],
+            [
+              -2.7986871404951827,
+              51.314137283457654
+            ],
+            [
+              -2.7987351539486025,
+              51.31416588509622
+            ],
+            [
+              -2.7987577938241492,
+              51.314208726500695
+            ],
+            [
+              -2.7987449384963217,
+              51.31426578148282
+            ],
+            [
+              -2.798704152208678,
+              51.31434341000084
+            ],
+            [
+              -2.7986811047042432,
+              51.314417894051566
+            ],
+            [
+              -2.7986002261533245,
+              51.314373392114746
+            ],
+            [
+              -2.7984559808877756,
+              51.314349415449065
+            ],
+            [
+              -2.7982964837395583,
+              51.31433968613281
+            ],
+            [
+              -2.7980888960359267,
+              51.314323547863985
+            ],
+            [
+              -2.798055997888024,
+              51.31431715960175
+            ],
+            [
+              -2.797893925701886,
+              51.31432169490225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "SPC-D",
+        "name": "Parcel D – Cuck Hill green",
+        "location": "Cuck Hill / Southfields",
+        "owner": "Shipham Parish Council",
+        "category": "Parish Council land",
+        "type": "Council-owned land",
+        "description": "Indicative Parish Council land boundary digitised from source plan page 5.",
+        "status": "Indicative boundary",
+        "source": "Parish land boundaries_0440 (1).pdf",
+        "source_page": 5,
+        "digitised": "2026-12-13",
+        "area_m2": 1898.3,
+        "accuracy": "Digitised from a non-georeferenced red-line plan; verify against source and title evidence before legal or transactional use."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.800364420093461,
+              51.312044834841
+            ],
+            [
+              -2.8003872607892193,
+              51.31204315171977
+            ],
+            [
+              -2.8006239475933805,
+              51.31207554458965
+            ],
+            [
+              -2.800394891703467,
+              51.31250610399378
+            ],
+            [
+              -2.8001043475199827,
+              51.31289079649514
+            ],
+            [
+              -2.800065468322319,
+              51.31282096152537
+            ],
+            [
+              -2.800104706669686,
+              51.31269191403645
+            ],
+            [
+              -2.7999621586869745,
+              51.312670258664085
+            ],
+            [
+              -2.800099707291677,
+              51.312236899027674
+            ],
+            [
+              -2.8001909173073005,
+              51.31221264377783
+            ],
+            [
+              -2.800254163299912,
+              51.31218691593582
+            ],
+            [
+              -2.800322095604942,
+              51.31212456950589
+            ],
+            [
+              -2.800364420093461,
+              51.312044834841
+            ]
+          ]
+        ]
+      }
     }
-  },
-  "features": []
+  ]
 }
